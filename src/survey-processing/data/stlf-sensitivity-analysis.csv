@@ -1,5 +1,5 @@
 ﻿sample_rank,title,filter,manual_filter_reason,prisma_filter_category
-600,Ultra-short-term Multi-region Power Load Forecasting Based on Spearman-GCN-GRU Model | 基于 Spearman-GCN-GRU 模型的超短期多区域电力负荷预测,Highly Relevant but not retreivable as of 2nd Dez 2026,Regional grid load; interval unclear,
+600,Ultra-short-term Multi-region Power Load Forecasting Based on Spearman-GCN-GRU Model | 基于 Spearman-GCN-GRU 模型的超短期多区域电力负荷预测,Highly Relevant,Regional grid load; interval unclear,
 700,Short Term Load Forecasting for Smart Distribution System Planning Using Deep Neural Networks: A Hybrid Approach,Highly Relevant,Distribution grid load; 30-min data,
 1520,BILSTM-SimAM: An improved algorithm for short-term electric load forecasting based on multi-feature,Relevant,Household load; daily forecast,
 280,Investigation for Applicability of Deep Learning Based Prediction Model in Energy Consumption Analysis,Relevant,Household load; interval unclear,
