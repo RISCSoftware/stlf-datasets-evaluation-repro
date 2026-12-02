@@ -1,0 +1,101 @@
+﻿sample_rank,title,filter,manual_filter_reason,prisma_filter_category
+600,Ultra-short-term Multi-region Power Load Forecasting Based on Spearman-GCN-GRU Model | 基于 Spearman-GCN-GRU 模型的超短期多区域电力负荷预测,Highly Relevant but not retreivable as of 2nd Dez 2026,Regional grid load; interval unclear,
+700,Short Term Load Forecasting for Smart Distribution System Planning Using Deep Neural Networks: A Hybrid Approach,Highly Relevant,Distribution grid load; 30-min data,
+1520,BILSTM-SimAM: An improved algorithm for short-term electric load forecasting based on multi-feature,Relevant,Household load; daily forecast,
+280,Investigation for Applicability of Deep Learning Based Prediction Model in Energy Consumption Analysis,Relevant,Household load; interval unclear,
+500,Long Short-Term Memory Autoencoder and Extreme Gradient Boosting-Based Factory Energy Management Framework for Power Consumption Forecasting,Relevant,Factory electricity load; STLF unclear,
+540,Geometric Loss-Enabled Complex Neural Network for Multi-Energy Load Forecasting in Integrated Energy Systems,Relevant,"Multi-energy load; hourly, electric component",
+640,Individual household load forecasting using bi-directional LSTM network with time-based embedding,Relevant,Household load; interval unclear,
+760,Enhancing peak prediction in residential load forecasting with soft dynamic time wrapping loss functions,Relevant,Residential load; peak forecasting,
+1120,Long Term Forecasting Method for Microgrid Multi Load Considering Seasonal Influencing Factors,Relevant,Microgrid electric load; interval unclear,
+1180,Research on Negative Charge Prediction Method Based on Deep Learning,Relevant,Australian load data; 30-min sampling,
+1480,Application of LSTM Network Combining Global and Local Learning in Power Load Forecasting,Relevant,Irish household load; 30-min data,
+1600,Collaborative Research on Customer Electricity Demand Forecasting and Power System Planning on Basis of Fuzzy Algorithms,Relevant,Customer electricity load; interval unclear,
+1700,Operating Cost and Peak Load Driven Day-Ahead Multivariate Load Forecasting for Integrated Coal Mine Energy Systems,Relevant,Coal-mine load; peaks and costs,
+1720,Short-Term Power Load Forecasting of Multi-Charging Piles Based on Improved Gate Recurrent Unit,Relevant,EV charging load; interval unclear,
+20,Resilient data-driven non-intrusive load monitoring for efficient energy management using machine learning techniques,Not Relevant,"Appliance monitoring, NILM",NILM
+40,Application of improved DBN and GRU based on intelligent optimization algorithm in power load identification and prediction,Not Relevant,Main focus NILM,NILM
+60,Efficient damage prediction and sensitivity analysis in rectangular welded plates subjected to repeated blast loads utilizing deep learning networks,Not Relevant,Structural damage,Different field
+80,Integrating canonical correlation analysis with machine learning for power quality disturbance classification,Not Relevant,Power quality classification,Different field
+100,High-fidelity simulation of FRP-confined concrete-filled steel tubes: the synergy of empirical and machine learning techniques,Not Relevant,Concrete structure simulation,Different field
+120,Artificial intelligence-driven assessment of salt caverns for underground hydrogen storage in Poland,Not Relevant,Hydrogen storage,Different field
+140,Comprehensive study on the Python-based regression machine learning models for prediction of uniaxial compressive strength using multiple parameters in Charnockite rocks,Not Relevant,Rock strength,Different field
+160,Transformer-based settlement prediction model of pile composite foundation under embankment loading,Not Relevant,Foundation settlement,Different field
+180,Tidal Crowds: A Federated Crowd Flow Prediction Algorithm,Not Relevant,Crowd flow prediction,Different field
+200,Adaptive-Quadratic-Neural-Network-Based Multifidelity Modeling Approach for Buckling of Stiffened Panels,Not Relevant,Panel buckling,Different field
+220,Optimal regression analysis for estimating the settlement of the deep foundations socketed into rock,Not Relevant,Foundation settlement,Different field
+240,Prediction method for the dynamic response of expressway lateritic soil subgrades on the basis of Bayesian optimization CatBoost,Not Relevant,Soil subgrade response,Different field
+260,Multi-data classification detection in smart grid under false data injection attack based on Inception network,Not Relevant,Cyberattack detection,Different field
+300,Ultra-short-term wind power forecasting based on a dual-channel deep learning model with improved coot optimization algorithm,Not Relevant,Wind generation,Weather/renewables
+320,Multi-Objective energy management of Solar-Powered integrated energy system under forecast uncertainty based on a novel Dual-Layer correction framework,Not Relevant,Solar dispatch optimisation,Weather/renewables
+340,Assessment of ammonia-diesel fuel blends on compression ignition engine performance and emissions using machine learning techniques,Not Relevant,Engine emissions,Different field
+360,Research on load prediction of low-calorific fuel fired gas turbine based on data and knowledge hybrid model,Not Relevant,Gas turbine generation load,Wrong target
+380,Wind speed prediction in China with fully-convolutional deep neural network,Not Relevant,Wind speed,Weather/renewables
+400,Ultra-short-term global horizontal irradiance forecasting based on a novel and hybrid GRU-TCN model,Not Relevant,Solar irradiance,Weather/renewables
+420,A Lightweight Electric Meter Recognition Model for Power Inspection Robots,Not Relevant,Meter image recognition,Other grid task
+440,Gradient Boosting Regression Tree Optimized with Slime Mould Algorithm to Predict the Higher Heating Value of Municipal Solid Waste,Not Relevant,Waste heating value,Heating/cooling
+460,Predicting the shear strength of rectangular RC beams strengthened with externally-bonded FRP composites using constrained monotonic neural networks,Not Relevant,Concrete beam strength,Different field
+480,Embedding the weather prediction errors (WPE) into the photovoltaic (PV) forecasting method using deep learning,Not Relevant,PV generation,Weather/renewables
+520,FastBeltNet: a dual-branch light-weight network for real-time conveyor belt edge detection,Not Relevant,Conveyor belt detection,Different field
+560,Forecasting wind power using Optimized Recurrent Neural Network strategy with time-series data,Not Relevant,Wind generation,Weather/renewables
+580,Enhanced detection of low-rate DDoS attack patterns using machine learning models,Not Relevant,DDoS detection,Other grid task
+620,Hybrid deep learning models for time series forecasting of solar power,Not Relevant,Solar generation,Weather/renewables
+660,Federated learning inspired Antlion based orchestration for Edge computing environment,Not Relevant,Edge computing,Different field
+680,FedMon: A Federated Learning Monitoring Toolkit,Not Relevant,Federated learning toolkit,Different field
+720,The Remaining Life Prediction of Rails Based on Convolutional Bi-Directional Long and Short-Term Memory Neural Network with Residual Self-Attention Mechanism,Not Relevant,Rail remaining life,Different field
+740,A newly developed multi-objective evolutionary paradigm for predicting suspended sediment load,Not Relevant,Sediment load,Different field
+780,Stochastic techno-economic assessment of future renewable energy networks based on integrated deep-learning framework: A case study of South Korea,Not Relevant,Renewable energy scenarios,Weather/renewables
+800,Short-Term Wind Power Scenario Generation Based on Conditional Latent Diffusion Models,Not Relevant,Wind power scenarios,Weather/renewables
+820,Chatter Detection Approach Based on Wavelet Synchrosqueezing and t-Distributed Stochastic Neighbor Embedding for a Turning Process,Not Relevant,Machining chatter,Different field
+840,A hyperspectral band selection method based on sparse band attention network for maize seed variety identification,Not Relevant,Maize seed classification,Different field
+860,Multistage spatio-temporal attention network based on NODE for short-term PV power forecasting,Not Relevant,PV generation,Weather/renewables
+880,The univariate model for long-term wind speed forecasting based on wavelet soft threshold denoising and improved Autoformer,Not Relevant,Wind speed,Weather/renewables
+900,An ensemble framework for detection of DNS-Over-HTTPS (DOH) traffic,Not Relevant,Network traffic detection,Different field
+920,District heating load patterns and short-term forecasting for buildings and city level,Not Relevant,District heating demand,Heating/cooling
+940,Online assessment of transient power angle & voltage in power system: Realizing fast prediction and fast update in any scenarios,Not Relevant,Transient angle and voltage,Different field
+960,Quantitative forecasting of bed sediment load in river engineering: an investigation into machine learning methodologies for complex phenomena,Not Relevant,River sediment load,Different field
+980,Residual Shrinkage ViT with Discriminative Rebalancing Strategy for Small and Imbalanced Fault Diagnosis,Not Relevant,Fault diagnosis,Other grid task
+1000,A data-driven flow loss prediction model for the blade hub region of a boundary layer ingestion fan rotor,Not Relevant,Aerodynamic flow loss,Different field
+1020,Towards a Digital Twin Power System: A Case Study for Wind Power Forecasting,Not Relevant,Wind generation,Weather/renewables
+1040,Improved Physics-Informed Neural Network based AC Power Flow for Distribution Networks,Not Relevant,AC power flow,Other grid task
+1060,A Comparative Study of Photovoltaic Power Prediction Models Based on BP and XGBoost,Not Relevant,PV generation,Weather/renewables
+1080,A hybrid deep learning methodology for wind power forecasting based on attention,Not Relevant,Wind generation,Weather/renewables
+1100,Scenario Generation Method Considering the Uncertainty of Renewable Energy Generations Based on Generative Adversarial Networks,Not Relevant,Renewable generation scenarios,Weather/renewables
+1140,Optimizing Energy Efficiency in Smart Grids Using Machine Learning Algorithms: A Case Study in Electrical Engineering,Not Relevant,BESS optimisation; peak shaving,Optimisation/BESS
+1160,THE RESEARCH AND APPLICATION OF DIFFERENTIATED PREDICTION METHODS FOR FLEXIBLE LOAD TYPES IN VIRTUAL POWER PLANTS,Not Relevant,VPP applications; forecasting secondary,VPP focus
+1200,A DenseNet Approach to Composite Power System Risk Assessment,Not Relevant,Power system risk,Different field
+1220,Game Theory and Deep Learning for Predicting Demand for Future Resources Within Blockchain-Networks,Not Relevant,Blockchain resource demand,No STLF experiment
+1240,Load Forecasting for Electric Propulsion Vessels Based on RBF Neural Network,Not Relevant,Ship propulsion load,Ship propulsion
+1260,Photovoltaic Performance Assessment in Different Weather Conditions Utilizing an Artificial Neural Network Ensemble,Not Relevant,PV performance,Weather/renewables
+1280,Icing Prediction of Fan Blades Based on Feature Correlation Analysis and Convolutional Neural Network,Not Relevant,Fan blade icing,Different field
+1300,Performance Evaluation of Split Computing with TinyML on IoT Devices,Not Relevant,IoT computing performance,Different field
+1320,Optimization and analysis of distributed power carrying capacity of distribution network based on DR-DQN,Not Relevant,Grid hosting capacity,Different field
+1340,Review of Time Series Forecasting Methods and Error Evaluation: The Whole Process of Forecasting Exemplified with the German Electricity Consumption,Not Relevant,Methods review; load only an example,Methods overview
+1360,Construction and research of forecasting method of electrical fault based on machine learning and decision tree,Not Relevant,Electrical fault prediction,Other grid task
+1380,A Stacking Ensemble Learning Method for Non-Intrusive Appliance Load Monitoring,Not Relevant,"Appliance monitoring, NILM",NILM
+1400,Hybrid Neural Network Day-ahead Electricity Price Prediction Model Embedded with Multi-Head Attention Mechanism,Not Relevant,Electricity price,Electricity price
+1420,Machine Learning-Driven Prediction of Load Shedding During Cascading Outages,Not Relevant,Outage load shedding,Other grid task
+1440,PV Power Forecasting Using Deep Learning and Physical Models: Case Study of Morocco,Not Relevant,PV generation,Weather/renewables
+1460,Dynamic Generative Residual Graph Convolutional Neural Networks for Electricity Theft Detection,Not Relevant,Electricity theft detection,Other grid task
+1500,Smart grid stability prediction using binary manta ray foraging-based machine learning,Not Relevant,Grid stability,Other grid task
+1540,Optimization of Occupant Restraint System Using Machine Learning for THOR-M50 and Euro NCAP,Not Relevant,Vehicle safety optimisation,Different field
+1560,Migratable Power System Transient Stability Assessment Method Based on Improved XGBoost,Not Relevant,Transient grid stability,Other grid task
+1580,Photovoltaic Power Prediction Considering VMD-CNN-LSTM and Migration Learning Frameworks for Poor Data Areas,Not Relevant,PV generation,Weather/renewables
+1620,Composite Foundation Settlement Prediction Based on LSTM–Transformer Model for CFG,Not Relevant,Foundation settlement,Different field
+1640,Short-Term Wind Power Prediction Based on IAVOA-LSTM Neural Network,Not Relevant,Wind generation,Weather/renewables
+1660,AI-based forecasting for optimised solar energy management and smart grid efficiency,Not Relevant,Solar generation,Weather/renewables
+1680,"Mazed and Confused: A Dataset of Cybersickness, Working Memory, Mental Load, Physical Load, and Attention During a Real Walking Task in VR",Not Relevant,VR mental and physical load,Different field
+1740,Research on Photovoltaic Power Generation Prediction Based on LSTM-Informer,Not Relevant,PV generation,Weather/renewables
+1760,Battery health diagnostics: Bridging the gap between academia and industry,Not Relevant,Battery health,Wrong target
+1780,Analysis of Biogas Processing Control in Composting Tools Using IoT with the Gated Recurrent Unit (GRU) Method,Not Relevant,Biogas process control,Different field
+1800,Data-Driven Facility Location Balancing using Machine Learning and Shannon Entropy,Not Relevant,Facility location,Different field
+1820,"Smart Grids as Cyber Physical Systems: Artificial Intelligence, Cybersecurity, and Clean Energy for Next Generation Smart Grids",Not Relevant,Broad smart-grid reference,Broad reference
+1840,Deep Learning Applications in Vessel Dead Reckoning to Deal with Missing Automatic Identification System Data,Not Relevant,Ship position,Different field
+1860,Smart Grid Solar Tracking Optimization using Deep Reinforcement Learning Algorithm,Not Relevant,Solar tracking optimisation,Weather/renewables
+1880,Short-Term Combination Prediction of Wind Power Considering Meteorological Complexity and Wind Power Volatility,Not Relevant,Wind generation,Weather/renewables
+1900,A Small Object Real-Time Detection Method for Power Line Inspection in Low-Illuminance Environments,Not Relevant,Power-line object detection,Different field
+1920,Toward an Online Monitoring of Structural Performance Based on Physics-Informed Hybrid Modeling Method,Not Relevant,Structural monitoring,Different field
+1940,The rotor as a sensor – observing shear and veer from the operational data of a large wind turbine,Not Relevant,Wind turbine shear and veer,Weather/renewables
+1960,Cyber-Attack Detection in Smart Grids: A Comparative Analysis of Supervised and Semi-Supervised Methods,Not Relevant,Cyberattack detection,Other grid task
+1980,Research on distributed photovoltaic power prediction method based on reinforcement learning,Not Relevant,PV generation,Weather/renewables
+2000,STOICHIOMETRIC THERMODYNAMIC EQUILIBRIUM MODELS FOR DOWNDRAFT GASIFIERS: A REVIEW,Not Relevant,Gasifier models,Wrong target
